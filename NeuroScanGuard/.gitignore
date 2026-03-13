@@ -1,0 +1,40 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+local.properties
+android/.gradle
+android/app/build/
+android/keystores/
+ios/build/
+ios/Pods/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+.xcode.env.local
+*.haste_cache
+
+# Python backend
+backend/__pycache__/
+backend/*.pyc
+backend/outputs/
+backend/.env
+backend/venv/
+backend/.pytest_cache/
+*.egg-info/
+
+# General
+.env
+.env.local
+.DS_Store
+*.log
+coverage/
+dist/
+build/
